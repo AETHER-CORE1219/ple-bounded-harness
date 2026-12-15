@@ -1,0 +1,7 @@
+# Prototype configuration. Full kit check and dev-set artifacts are pending.
+name: verified-quantity-router
+model_api: google-cloud/gemini-4-hydrogen
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python 'websockets==15.0.1'
+serve: /opt/harness/venv/bin/python {src}/serve.py
